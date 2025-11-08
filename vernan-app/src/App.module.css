@@ -1,0 +1,13 @@
+.app {
+    max-width: 100vw;
+    overflow-x: hidden;
+    background-color: #FDFCF7; 
+    min-height: 100vh;
+  }
+  
+  .mainContent {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 2rem;
+    padding-top: 100px;
+  }

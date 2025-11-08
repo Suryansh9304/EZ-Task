@@ -1,0 +1,17 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #FDFCF7; 
+  overflow-x: hidden; 
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: #000033;
+}
